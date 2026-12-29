@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/anudeep-danne/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/anudeep-danne/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1748-sum-of-unique-elements](https://github.com/anudeep-danne/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/anudeep-danne/Leetcode/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Hash Table
@@ -22,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/anudeep-danne/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Math
+|  |
+| ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/anudeep-danne/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
